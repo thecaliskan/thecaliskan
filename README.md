@@ -9,15 +9,15 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [phpredis/phpredis](https://github.com/phpredis/phpredis) ([6.4.0RC2](https://github.com/phpredis/phpredis/releases/tag/6.4.0RC2), today) - A PHP extension for Redis
-- [laravel/horizon](https://github.com/laravel/horizon) ([v5.52.0](https://github.com/laravel/horizon/releases/tag/v5.52.0), 1 week ago) - Dashboard and code-driven configuration for Laravel queues.
+- [phpredis/phpredis](https://github.com/phpredis/phpredis) ([6.4.0RC2](https://github.com/phpredis/phpredis/releases/tag/6.4.0RC2), 1 day ago) - A PHP extension for Redis
+- [laravel/horizon](https://github.com/laravel/horizon) ([v5.52.0](https://github.com/laravel/horizon/releases/tag/v5.52.0), 2 weeks ago) - Dashboard and code-driven configuration for Laravel queues.
 - [php/pecl-networking-ssh2](https://github.com/php/pecl-networking-ssh2) ([1.6.1](https://github.com/php/pecl-networking-ssh2/releases/tag/1.6.1), 2 weeks ago) - Bindings for the libssh2 library
 - [spatie/ping](https://github.com/spatie/ping) ([1.2.3](https://github.com/spatie/ping/releases/tag/1.2.3), 1 month ago) - Run an ICMP ping and get structured results
 - [spatie/backtrace](https://github.com/spatie/backtrace) ([1.8.2](https://github.com/spatie/backtrace/releases/tag/1.8.2), 8 months ago) - A better backtrace
 
 #### 👷 Check out what I'm currently working on
 
-- [thecaliskan/oort](https://github.com/thecaliskan/oort) - Lightweight Docker Base Image for PHP Applications (6 days ago)
+- [thecaliskan/oort](https://github.com/thecaliskan/oort) - Lightweight Docker Base Image for PHP Applications (1 week ago)
 - [thecaliskan/oort-docs](https://github.com/thecaliskan/oort-docs) - OORT Documentation (1 month ago)
 - [thecaliskan/olympus](https://github.com/thecaliskan/olympus) -  (3 months ago)
 - [php/pecl-networking-ssh2](https://github.com/php/pecl-networking-ssh2) - Bindings for the libssh2 library (3 months ago)
