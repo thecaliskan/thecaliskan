@@ -9,11 +9,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [phpredis/phpredis](https://github.com/phpredis/phpredis) ([6.4.0RC2](https://github.com/phpredis/phpredis/releases/tag/6.4.0RC2), 1 day ago) - A PHP extension for Redis
 - [laravel/horizon](https://github.com/laravel/horizon) ([v5.52.0](https://github.com/laravel/horizon/releases/tag/v5.52.0), 2 weeks ago) - Dashboard and code-driven configuration for Laravel queues.
 - [php/pecl-networking-ssh2](https://github.com/php/pecl-networking-ssh2) ([1.6.1](https://github.com/php/pecl-networking-ssh2/releases/tag/1.6.1), 2 weeks ago) - Bindings for the libssh2 library
 - [spatie/ping](https://github.com/spatie/ping) ([1.2.3](https://github.com/spatie/ping/releases/tag/1.2.3), 1 month ago) - Run an ICMP ping and get structured results
 - [spatie/backtrace](https://github.com/spatie/backtrace) ([1.8.2](https://github.com/spatie/backtrace/releases/tag/1.8.2), 8 months ago) - A better backtrace
+- [thecaliskan/proxy-api](https://github.com/thecaliskan/proxy-api) ([v1.1.0](https://github.com/thecaliskan/proxy-api/releases/tag/v1.1.0), 11 months ago) - Proxy API for HTTP Request
 
 #### 👷 Check out what I'm currently working on
 
