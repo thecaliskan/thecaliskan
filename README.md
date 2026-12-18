@@ -9,7 +9,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [spatie/backtrace](https://github.com/spatie/backtrace) ([1.8.3](https://github.com/spatie/backtrace/releases/tag/1.8.3), 2 days ago) - A better backtrace
+- [spatie/backtrace](https://github.com/spatie/backtrace) ([1.8.4](https://github.com/spatie/backtrace/releases/tag/1.8.4), today) - A better backtrace
 - [laravel/horizon](https://github.com/laravel/horizon) ([v5.52.0](https://github.com/laravel/horizon/releases/tag/v5.52.0), 1 month ago) - Dashboard and code-driven configuration for Laravel queues.
 - [php/pecl-networking-ssh2](https://github.com/php/pecl-networking-ssh2) ([1.6.1](https://github.com/php/pecl-networking-ssh2/releases/tag/1.6.1), 1 month ago) - Bindings for the libssh2 library
 - [spatie/ping](https://github.com/spatie/ping) ([1.2.3](https://github.com/spatie/ping/releases/tag/1.2.3), 2 months ago) - Run an ICMP ping and get structured results
