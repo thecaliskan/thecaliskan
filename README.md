@@ -9,16 +9,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [spatie/backtrace](https://github.com/spatie/backtrace) ([1.8.4](https://github.com/spatie/backtrace/releases/tag/1.8.4), 1 day ago) - A better backtrace
+- [spatie/backtrace](https://github.com/spatie/backtrace) ([1.8.4](https://github.com/spatie/backtrace/releases/tag/1.8.4), 2 days ago) - A better backtrace
 - [laravel/horizon](https://github.com/laravel/horizon) ([v5.52.0](https://github.com/laravel/horizon/releases/tag/v5.52.0), 1 month ago) - Dashboard and code-driven configuration for Laravel queues.
 - [php/pecl-networking-ssh2](https://github.com/php/pecl-networking-ssh2) ([1.6.1](https://github.com/php/pecl-networking-ssh2/releases/tag/1.6.1), 1 month ago) - Bindings for the libssh2 library
 - [spatie/ping](https://github.com/spatie/ping) ([1.2.3](https://github.com/spatie/ping/releases/tag/1.2.3), 2 months ago) - Run an ICMP ping and get structured results
-- [thecaliskan/proxy-api](https://github.com/thecaliskan/proxy-api) ([v1.1.0](https://github.com/thecaliskan/proxy-api/releases/tag/v1.1.0), 11 months ago) - Proxy API for HTTP Request
+- [thecaliskan/proxy-api](https://github.com/thecaliskan/proxy-api) ([v1.1.0](https://github.com/thecaliskan/proxy-api/releases/tag/v1.1.0), 1 year ago) - Proxy API for HTTP Request
 
 #### 👷 Check out what I'm currently working on
 
-- [thecaliskan/oort-docs](https://github.com/thecaliskan/oort-docs) - OORT Documentation (today)
 - [thecaliskan/oort](https://github.com/thecaliskan/oort) - Lightweight Docker Base Image for PHP Applications (today)
+- [thecaliskan/oort-docs](https://github.com/thecaliskan/oort-docs) - OORT Documentation (1 day ago)
 - [thecaliskan/olympus](https://github.com/thecaliskan/olympus) -  (3 months ago)
 - [php/pecl-networking-ssh2](https://github.com/php/pecl-networking-ssh2) - Bindings for the libssh2 library (4 months ago)
 - [prasanthc41m/ping-extension](https://github.com/prasanthc41m/ping-extension) - A GNOME Shell extension that pings. (7 months ago)
